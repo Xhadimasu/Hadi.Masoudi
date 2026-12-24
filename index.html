@@ -372,7 +372,7 @@ async function refreshAnalysis(){
   $("high").textContent=money(Math.max(...data.slice(-24).map(x=>Number(x[2]))));
   drawChart(data);
   showAnalysis(a);
-  $("chartStatus").textContent="داده کندل از Binance دریافت شد | "+$("timeframe").value;
+  $("chartStatus").textContent="داده کندل از "+activeMarketSource+" دریافت شد | "+$("timeframe").value;
   $("sources").textContent="نمودار: Binance | بازار: "+$("marketType").value+" | آخرین به‌روزرسانی: "+new Date().toLocaleTimeString("fa-IR");
   setStatus("اتصال نمودار برقرار است");
  }catch(e){
