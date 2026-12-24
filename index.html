@@ -27,56 +27,56 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:30px}
 </head>
 <body>
 <header>
- <div><div class="logo">Crypto<span>Point</span></div><div class="creator">تحلیل بازار ارزهای دیجیتال | سازنده: hadi m67</div></div>
- <nav><button class="active" data-tab="market">بازار</button><button data-tab="favorites">علاقه‌مندی‌ها ★</button><button data-tab="assistant">گفت‌وگوی هوشمند</button></nav>
+ <div><div class="logo">Crypto<span>Point</span></div><div class="creator">طھط­ظ„غŒظ„ ط¨ط§ط²ط§ط± ط§ط±ط²ظ‡ط§غŒ ط¯غŒط¬غŒطھط§ظ„ | ط³ط§ط²ظ†ط¯ظ‡: hadi m67</div></div>
+ <nav><button class="active" data-tab="market">ط¨ط§ط²ط§ط±</button><button data-tab="favorites">ط¹ظ„ط§ظ‚ظ‡â€Œظ…ظ†ط¯غŒâ€Œظ‡ط§ âک…</button><button data-tab="assistant">ع¯ظپطھâ€Œظˆع¯ظˆغŒ ظ‡ظˆط´ظ…ظ†ط¯</button></nav>
 </header>
 <main>
  <section class="hero">
-  <h1>بازار را هوشمندتر بررسی کن</h1>
-  <div class="muted">جستجوی زنده ارزها با نام فارسی، نام انگلیسی یا نماد؛ انتخاب ارز برای مشاهده نمودار و بررسی شرایط بازار.</div>
+  <h1>ط¨ط§ط²ط§ط± ط±ط§ ظ‡ظˆط´ظ…ظ†ط¯طھط± ط¨ط±ط±ط³غŒ ع©ظ†</h1>
+  <div class="muted">ط¬ط³طھط¬ظˆغŒ ط²ظ†ط¯ظ‡ ط§ط±ط²ظ‡ط§ ط¨ط§ ظ†ط§ظ… ظپط§ط±ط³غŒطŒ ظ†ط§ظ… ط§ظ†ع¯ظ„غŒط³غŒ غŒط§ ظ†ظ…ط§ط¯ط› ط§ظ†طھط®ط§ط¨ ط§ط±ط² ط¨ط±ط§غŒ ظ…ط´ط§ظ‡ط¯ظ‡ ظ†ظ…ظˆط¯ط§ط± ظˆ ط¨ط±ط±ط³غŒ ط´ط±ط§غŒط· ط¨ط§ط²ط§ط±.</div>
   <div class="toolbar">
-   <input id="search" class="field search" placeholder="جستجو: بیت‌کوین، Bitcoin، BTC ..." autocomplete="off">
-   <select id="sort" class="field"><option value="rank">رتبه بازار</option><option value="change">بیشترین رشد</option><option value="drop">بیشترین افت</option><option value="volume">حجم معاملات</option></select>
-   <button id="refresh">به‌روزرسانی</button>
+   <input id="search" class="field search" placeholder="ط¬ط³طھط¬ظˆ: ط¨غŒطھâ€Œع©ظˆغŒظ†طŒ BitcoinطŒ BTC ..." autocomplete="off">
+   <select id="sort" class="field"><option value="rank">ط±طھط¨ظ‡ ط¨ط§ط²ط§ط±</option><option value="change">ط¨غŒط´طھط±غŒظ† ط±ط´ط¯</option><option value="drop">ط¨غŒط´طھط±غŒظ† ط§ظپطھ</option><option value="volume">ط­ط¬ظ… ظ…ط¹ط§ظ…ظ„ط§طھ</option></select>
+   <button id="refresh">ط¨ظ‡â€Œط±ظˆط²ط±ط³ط§ظ†غŒ</button>
   </div>
   <div class="stats">
-   <div class="stat"><span class="muted">ارزهای بارگذاری‌شده</span><b id="coinCount">—</b></div>
-   <div class="stat"><span class="muted">ارز انتخاب‌شده</span><b id="selectedName">—</b></div>
-   <div class="stat"><span class="muted">وضعیت داده</span><b id="dataStatus" style="font-size:15px">در حال اتصال...</b></div>
+   <div class="stat"><span class="muted">ط§ط±ط²ظ‡ط§غŒ ط¨ط§ط±ع¯ط°ط§ط±غŒâ€Œط´ط¯ظ‡</span><b id="coinCount">â€”</b></div>
+   <div class="stat"><span class="muted">ط§ط±ط² ط§ظ†طھط®ط§ط¨â€Œط´ط¯ظ‡</span><b id="selectedName">â€”</b></div>
+   <div class="stat"><span class="muted">ظˆط¶ط¹غŒطھ ط¯ط§ط¯ظ‡</span><b id="dataStatus" style="font-size:15px">ط¯ط± ط­ط§ظ„ ط§طھطµط§ظ„...</b></div>
   </div>
  </section>
  <div class="layout">
   <section class="panel" id="marketPanel">
-   <div class="section-title" id="listTitle">همه ارزها</div>
-   <div id="coinList" class="coin-list"><div class="empty">در حال دریافت فهرست ارزها...</div></div>
-   <div class="notice">داده‌های بازار از سرویس عمومی CoinGecko دریافت می‌شود. ممکن است محدودیت درخواست یا قطعی موقت سرویس رخ دهد.</div>
+   <div class="section-title" id="listTitle">ظ‡ظ…ظ‡ ط§ط±ط²ظ‡ط§</div>
+   <div id="coinList" class="coin-list"><div class="empty">ط¯ط± ط­ط§ظ„ ط¯ط±غŒط§ظپطھ ظپظ‡ط±ط³طھ ط§ط±ط²ظ‡ط§...</div></div>
+   <div class="notice">ط¯ط§ط¯ظ‡â€Œظ‡ط§غŒ ط¨ط§ط²ط§ط± ط§ط² ط³ط±ظˆغŒط³ ط¹ظ…ظˆظ…غŒ CoinGecko ط¯ط±غŒط§ظپطھ ظ…غŒâ€Œط´ظˆط¯. ظ…ظ…ع©ظ† ط§ط³طھ ظ…ط­ط¯ظˆط¯غŒطھ ط¯ط±ط®ظˆط§ط³طھ غŒط§ ظ‚ط·ط¹غŒ ظ…ظˆظ‚طھ ط³ط±ظˆغŒط³ ط±ط® ط¯ظ‡ط¯.</div>
   </section>
   <section class="panel">
-   <div class="section-title">نمودار و تحلیل اولیه</div>
-   <div id="chartTitle" class="muted" style="margin-bottom:9px">برای نمایش نمودار، یک ارز را انتخاب کن.</div>
-   <div id="chart" class="chart-wrap"><div class="chart-placeholder">پس از انتخاب ارز، نمودار آن نمایش داده می‌شود.</div></div>
-   <div id="signal" class="signal">تحلیل اولیه پس از انتخاب ارز نمایش داده می‌شود.</div>
-   <div class="notice">این تحلیل صرفاً آموزشی و مبتنی بر تغییرات قیمت و حجم است؛ سیگنال قطعی خرید یا فروش نیست. پیش از معامله، نمودار و حد ضرر را شخصاً بررسی کن.</div>
+   <div class="section-title">ظ†ظ…ظˆط¯ط§ط± ظˆ طھط­ظ„غŒظ„ ط§ظˆظ„غŒظ‡</div>
+   <div id="chartTitle" class="muted" style="margin-bottom:9px">ط¨ط±ط§غŒ ظ†ظ…ط§غŒط´ ظ†ظ…ظˆط¯ط§ط±طŒ غŒع© ط§ط±ط² ط±ط§ ط§ظ†طھط®ط§ط¨ ع©ظ†.</div>
+   <div id="chart" class="chart-wrap"><div class="chart-placeholder">ظ¾ط³ ط§ط² ط§ظ†طھط®ط§ط¨ ط§ط±ط²طŒ ظ†ظ…ظˆط¯ط§ط± ط¢ظ† ظ†ظ…ط§غŒط´ ط¯ط§ط¯ظ‡ ظ…غŒâ€Œط´ظˆط¯.</div></div>
+   <div id="signal" class="signal">طھط­ظ„غŒظ„ ط§ظˆظ„غŒظ‡ ظ¾ط³ ط§ط² ط§ظ†طھط®ط§ط¨ ط§ط±ط² ظ†ظ…ط§غŒط´ ط¯ط§ط¯ظ‡ ظ…غŒâ€Œط´ظˆط¯.</div>
+   <div class="notice">ط§غŒظ† طھط­ظ„غŒظ„ طµط±ظپط§ظ‹ ط¢ظ…ظˆط²ط´غŒ ظˆ ظ…ط¨طھظ†غŒ ط¨ط± طھط؛غŒغŒط±ط§طھ ظ‚غŒظ…طھ ظˆ ط­ط¬ظ… ط§ط³طھط› ط³غŒع¯ظ†ط§ظ„ ظ‚ط·ط¹غŒ ط®ط±غŒط¯ غŒط§ ظپط±ظˆط´ ظ†غŒط³طھ. ظ¾غŒط´ ط§ط² ظ…ط¹ط§ظ…ظ„ظ‡طŒ ظ†ظ…ظˆط¯ط§ط± ظˆ ط­ط¯ ط¶ط±ط± ط±ط§ ط´ط®طµط§ظ‹ ط¨ط±ط±ط³غŒ ع©ظ†.</div>
   </section>
  </div>
  <section class="panel" id="assistantPanel" style="margin-top:16px;display:none">
-  <div class="section-title">دستیار گفت‌وگوی بازار</div>
-  <div class="muted" style="margin-bottom:10px">به فارسی درباره ارزها، مدیریت ریسک، نمودار و مفاهیم معامله‌گری سؤال کن.</div>
-  <div id="messages" class="chat-messages"><div class="bubble bot">سلام! من دستیار CryptoPoint هستم. برای فعال شدن پاسخ هوش مصنوعی، نشانی سرور امن خود را در تنظیمات کد وارد کن. کلید API را داخل این فایل عمومی قرار نده.</div></div>
-  <div class="chat-row"><input id="chatInput" class="field" placeholder="مثلاً وضعیت بیت‌کوین را چطور بررسی کنم؟"><button id="sendChat">ارسال</button></div>
-  <div class="notice">برای اتصال واقعی، یک API واسط (Backend) لازم است. GitHub Pages فقط فایل‌های فرانت‌اند را میزبانی می‌کند و محل امنی برای نگهداری کلید محرمانه API نیست.</div>
+  <div class="section-title">ط¯ط³طھغŒط§ط± ع¯ظپطھâ€Œظˆع¯ظˆغŒ ط¨ط§ط²ط§ط±</div>
+  <div class="muted" style="margin-bottom:10px">ط¨ظ‡ ظپط§ط±ط³غŒ ط¯ط±ط¨ط§ط±ظ‡ ط§ط±ط²ظ‡ط§طŒ ظ…ط¯غŒط±غŒطھ ط±غŒط³ع©طŒ ظ†ظ…ظˆط¯ط§ط± ظˆ ظ…ظپط§ظ‡غŒظ… ظ…ط¹ط§ظ…ظ„ظ‡â€Œع¯ط±غŒ ط³ط¤ط§ظ„ ع©ظ†.</div>
+  <div id="messages" class="chat-messages"><div class="bubble bot">ط³ظ„ط§ظ…! ظ…ظ† ط¯ط³طھغŒط§ط± CryptoPoint ظ‡ط³طھظ…. ط¨ط±ط§غŒ ظپط¹ط§ظ„ ط´ط¯ظ† ظ¾ط§ط³ط® ظ‡ظˆط´ ظ…طµظ†ظˆط¹غŒطŒ ظ†ط´ط§ظ†غŒ ط³ط±ظˆط± ط§ظ…ظ† ط®ظˆط¯ ط±ط§ ط¯ط± طھظ†ط¸غŒظ…ط§طھ ع©ط¯ ظˆط§ط±ط¯ ع©ظ†. ع©ظ„غŒط¯ API ط±ط§ ط¯ط§ط®ظ„ ط§غŒظ† ظپط§غŒظ„ ط¹ظ…ظˆظ…غŒ ظ‚ط±ط§ط± ظ†ط¯ظ‡.</div></div>
+  <div class="chat-row"><input id="chatInput" class="field" placeholder="ظ…ط«ظ„ط§ظ‹ ظˆط¶ط¹غŒطھ ط¨غŒطھâ€Œع©ظˆغŒظ† ط±ط§ ع†ط·ظˆط± ط¨ط±ط±ط³غŒ ع©ظ†ظ…طں"><button id="sendChat">ط§ط±ط³ط§ظ„</button></div>
+  <div class="notice">ط¨ط±ط§غŒ ط§طھطµط§ظ„ ظˆط§ظ‚ط¹غŒطŒ غŒع© API ظˆط§ط³ط· (Backend) ظ„ط§ط²ظ… ط§ط³طھ. GitHub Pages ظپظ‚ط· ظپط§غŒظ„â€Œظ‡ط§غŒ ظپط±ط§ظ†طھâ€Œط§ظ†ط¯ ط±ط§ ظ…غŒط²ط¨ط§ظ†غŒ ظ…غŒâ€Œع©ظ†ط¯ ظˆ ظ…ط­ظ„ ط§ظ…ظ†غŒ ط¨ط±ط§غŒ ظ†ع¯ظ‡ط¯ط§ط±غŒ ع©ظ„غŒط¯ ظ…ط­ط±ظ…ط§ظ†ظ‡ API ظ†غŒط³طھ.</div>
  </section>
 </main>
-<footer>CryptoPoint — hadi m67 | اطلاعات بازار ممکن است با تأخیر یا محدودیت سرویس همراه باشد.</footer>
+<footer>CryptoPoint â€” hadi m67 | ط§ط·ظ„ط§ط¹ط§طھ ط¨ط§ط²ط§ط± ظ…ظ…ع©ظ† ط§ط³طھ ط¨ط§ طھط£ط®غŒط± غŒط§ ظ…ط­ط¯ظˆط¯غŒطھ ط³ط±ظˆغŒط³ ظ‡ظ…ط±ط§ظ‡ ط¨ط§ط´ط¯.</footer>
 <script>
 const API='https://api.coingecko.com/api/v3';
-const AI_ENDPOINT=''; // آدرس سرور امن چت هوش مصنوعی را اینجا قرار بده؛ نمونه: https://your-server.example/chat
+const AI_ENDPOINT=''; // ط¢ط¯ط±ط³ ط³ط±ظˆط± ط§ظ…ظ† ع†طھ ظ‡ظˆط´ ظ…طµظ†ظˆط¹غŒ ط±ط§ ط§غŒظ†ط¬ط§ ظ‚ط±ط§ط± ط¨ط¯ظ‡ط› ظ†ظ…ظˆظ†ظ‡: https://your-server.example/chat
 const faNames={
- bitcoin:'بیت‌کوین',ethereum:'اتریوم',tether:'تتر',binancecoin:'بایننس کوین',solana:'سولانا',ripple:'ریپل',usdcoin:'یو‌اس‌دی کوین',dogecoin:'دوج‌کوین',tron:'ترون',cardano:'کاردانو',avalanche:'آوالانچ',chainlink:'چین‌لینک',polkadot:'پولکادات',litecoin:'لایت‌کوین','shiba-inu':'شیبا اینو',toncoin:'تون‌کوین',stellar:'استلار',sui:'سویی',pepe:'پپه',uniswap:'یونی‌سواپ',near:'نیر',aptos:'آپتوس',arbitrum:'آربیتروم',optimism:'آپتیمیسم','internet-computer':'اینترنت کامپیوتر',cosmos:'کازماس',filecoin:'فایل‌کوین',hedera:'هدرا',kaspa:'کاسپا',render-token:'رندر',the-graph:'گراف',maker:'میکر',aave:'آوه','ethereum-classic':'اتریوم کلاسیک',monero:'مونرو','bitcoin-cash':'بیت‌کوین کش','first-digital-usd':'اف‌دی‌یو‌اس‌دی'
+ bitcoin:'ط¨غŒطھâ€Œع©ظˆغŒظ†',ethereum:'ط§طھط±غŒظˆظ…',tether:'طھطھط±',binancecoin:'ط¨ط§غŒظ†ظ†ط³ ع©ظˆغŒظ†',solana:'ط³ظˆظ„ط§ظ†ط§',ripple:'ط±غŒظ¾ظ„',usdcoin:'غŒظˆâ€Œط§ط³â€Œط¯غŒ ع©ظˆغŒظ†',dogecoin:'ط¯ظˆط¬â€Œع©ظˆغŒظ†',tron:'طھط±ظˆظ†',cardano:'ع©ط§ط±ط¯ط§ظ†ظˆ',avalanche:'ط¢ظˆط§ظ„ط§ظ†ع†',chainlink:'ع†غŒظ†â€Œظ„غŒظ†ع©',polkadot:'ظ¾ظˆظ„ع©ط§ط¯ط§طھ',litecoin:'ظ„ط§غŒطھâ€Œع©ظˆغŒظ†','shiba-inu':'ط´غŒط¨ط§ ط§غŒظ†ظˆ',toncoin:'طھظˆظ†â€Œع©ظˆغŒظ†',stellar:'ط§ط³طھظ„ط§ط±',sui:'ط³ظˆغŒغŒ',pepe:'ظ¾ظ¾ظ‡',uniswap:'غŒظˆظ†غŒâ€Œط³ظˆط§ظ¾',near:'ظ†غŒط±',aptos:'ط¢ظ¾طھظˆط³',arbitrum:'ط¢ط±ط¨غŒطھط±ظˆظ…',optimism:'ط¢ظ¾طھغŒظ…غŒط³ظ…','internet-computer':'ط§غŒظ†طھط±ظ†طھ ع©ط§ظ…ظ¾غŒظˆطھط±',cosmos:'ع©ط§ط²ظ…ط§ط³',filecoin:'ظپط§غŒظ„â€Œع©ظˆغŒظ†',hedera:'ظ‡ط¯ط±ط§',kaspa:'ع©ط§ط³ظ¾ط§','render-token':'ط±ظ†ط¯ط±','the-graph':'ع¯ط±ط§ظپ',maker:'ظ…غŒع©ط±',aave:'ط¢ظˆظ‡','ethereum-classic':'ط§طھط±غŒظˆظ… ع©ظ„ط§ط³غŒع©',monero:'ظ…ظˆظ†ط±ظˆ','bitcoin-cash':'ط¨غŒطھâ€Œع©ظˆغŒظ† ع©ط´','first-digital-usd':'ط§ظپâ€Œط¯غŒâ€ŒغŒظˆâ€Œط§ط³â€Œط¯غŒ'
 };
 let coins=[],selected=null,tab='market',favorites=JSON.parse(localStorage.getItem('cp_favorites')||'[]');
 const $=id=>document.getElementById(id);
-const money=n=>n==null?'—':new Intl.NumberFormat('en-US',{maximumFractionDigits:n<1?6:2}).format(n);
+const money=n=>n==null?'â€”':new Intl.NumberFormat('en-US',{maximumFractionDigits:n<1?6:2}).format(n);
 function faName(c){return faNames[c.id]||c.name}
 function isFav(id){return favorites.includes(id)}
 function saveFav(){localStorage.setItem('cp_favorites',JSON.stringify(favorites))}
@@ -92,32 +92,32 @@ function visibleCoins(){
  return arr;
 }
 function render(){
- const arr=visibleCoins();$('coinCount').textContent=coins.length.toLocaleString('fa-IR');$('listTitle').textContent=tab==='favorites'?'ارزهای علاقه‌مندی':'همه ارزها';
+ const arr=visibleCoins();$('coinCount').textContent=coins.length.toLocaleString('fa-IR');$('listTitle').textContent=tab==='favorites'?'ط§ط±ط²ظ‡ط§غŒ ط¹ظ„ط§ظ‚ظ‡â€Œظ…ظ†ط¯غŒ':'ظ‡ظ…ظ‡ ط§ط±ط²ظ‡ط§';
  $('coinList').innerHTML=arr.length?arr.map(c=>`<div class="coin ${selected?.id===c.id?'selected':''}" data-id="${c.id}">
  <img src="${c.image}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
- <div><div class="coin-name">${faName(c)} <span class="coin-symbol">${c.symbol.toUpperCase()}</span></div><div class="coin-symbol">رتبه ${c.market_cap_rank||'—'}</div></div>
+ <div><div class="coin-name">${faName(c)} <span class="coin-symbol">${c.symbol.toUpperCase()}</span></div><div class="coin-symbol">ط±طھط¨ظ‡ ${c.market_cap_rank||'â€”'}</div></div>
  <div class="price">$${money(c.current_price)}</div><div class="change ${(c.price_change_percentage_24h||0)>=0?'up':'down'}">${(c.price_change_percentage_24h||0)>=0?'+':''}${(c.price_change_percentage_24h||0).toFixed(2)}%</div>
- <button class="star" data-fav="${c.id}" title="افزودن به علاقه‌مندی">${isFav(c.id)?'★':'☆'}</button></div>`).join(''):'<div class="empty">موردی پیدا نشد. عبارت دیگری جستجو کن یا ارزها را بارگذاری کن.</div>';
+ <button class="star" data-fav="${c.id}" title="ط§ظپط²ظˆط¯ظ† ط¨ظ‡ ط¹ظ„ط§ظ‚ظ‡â€Œظ…ظ†ط¯غŒ">${isFav(c.id)?'âک…':'âک†'}</button></div>`).join(''):'<div class="empty">ظ…ظˆط±ط¯غŒ ظ¾غŒط¯ط§ ظ†ط´ط¯. ط¹ط¨ط§ط±طھ ط¯غŒع¯ط±غŒ ط¬ط³طھط¬ظˆ ع©ظ† غŒط§ ط§ط±ط²ظ‡ط§ ط±ط§ ط¨ط§ط±ع¯ط°ط§ط±غŒ ع©ظ†.</div>';
 }
 async function loadCoins(){
- $('dataStatus').textContent='در حال دریافت...';
+ $('dataStatus').textContent='ط¯ط± ط­ط§ظ„ ط¯ط±غŒط§ظپطھ...';
  try{
   const r=await fetch(API+'/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page=1&sparkline=false&price_change_percentage=24h');
   if(!r.ok)throw Error('HTTP '+r.status);
-  coins=await r.json();$('dataStatus').textContent='متصل';render();
+  coins=await r.json();$('dataStatus').textContent='ظ…طھطµظ„';render();
   if(!selected&&coins.length)selectCoin(coins[0]);
- }catch(e){$('dataStatus').textContent='خطا در اتصال';$('coinList').innerHTML='<div class="empty">دریافت اطلاعات ناموفق بود. چند لحظه بعد دوباره تلاش کن.</div>';}
+ }catch(e){console.error('CryptoPoint market API error:',e);$('dataStatus').textContent='ط®ط·ط§ ط¯ط± ط¯ط±غŒط§ظپطھ ط¯ط§ط¯ظ‡';$('coinList').innerHTML='<div class="empty">ط§طھطµط§ظ„ ط¨ظ‡ ظ…ظ†ط¨ط¹ ظ‚غŒظ…طھ ط¨ط±ظ‚ط±ط§ط± ظ†ط´ط¯. ظ…ظ…ع©ظ† ط§ط³طھ API ظ…ط­ط¯ظˆط¯ ط´ط¯ظ‡ ط¨ط§ط´ط¯ غŒط§ ط§غŒظ†طھط±ظ†طھ ط¯ط³طھط±ط³غŒ ظ†ط¯ط§ط´طھظ‡ ط¨ط§ط´ط¯. ط¯ع©ظ…ظ‡ آ«ط¨ظ‡â€Œط±ظˆط²ط±ط³ط§ظ†غŒآ» ط±ط§ ط¨ط²ظ† ظˆ ط¯ظˆط¨ط§ط±ظ‡ ط§ظ…طھط­ط§ظ† ع©ظ†.</div>';}
 }
 function selectCoin(c){
  selected=c;$('selectedName').textContent=faName(c);$('chartTitle').textContent=faName(c)+' ('+c.symbol.toUpperCase()+')';
  const change=c.price_change_percentage_24h||0,volume=c.total_volume||0,cap=c.market_cap||0;
- let label=change>2?'رشد روزانه':change<-2?'افت روزانه':'نوسان محدود';
- let advice=change>4?'قیمت رشد قابل توجهی داشته؛ ورود هیجانی می‌تواند پرریسک باشد.':change<-4?'فشار فروش دیده می‌شود؛ برای بررسی برگشت، منتظر تأیید روند و حمایت بمان.':'تغییر روزانه محدود است؛ روند و حجم معاملات را در تایم‌فریم‌های مختلف بررسی کن.';
- $('signal').innerHTML=`<strong>بررسی اولیه: ${label}</strong><br>قیمت: $${money(c.current_price)}<br>تغییر ۲۴ ساعته: <span class="${change>=0?'up':'down'}">${change.toFixed(2)}%</span><br>حجم ۲۴ ساعته: $${money(volume)}<br>ارزش بازار: $${money(cap)}<br>${advice}<br><span class="muted">این اطلاعات به‌تنهایی نقطه ورود یا خروج معتبر تعیین نمی‌کند.</span>`;
+ let label=change>2?'ط±ط´ط¯ ط±ظˆط²ط§ظ†ظ‡':change<-2?'ط§ظپطھ ط±ظˆط²ط§ظ†ظ‡':'ظ†ظˆط³ط§ظ† ظ…ط­ط¯ظˆط¯';
+ let advice=change>4?'ظ‚غŒظ…طھ ط±ط´ط¯ ظ‚ط§ط¨ظ„ طھظˆط¬ظ‡غŒ ط¯ط§ط´طھظ‡ط› ظˆط±ظˆط¯ ظ‡غŒط¬ط§ظ†غŒ ظ…غŒâ€Œطھظˆط§ظ†ط¯ ظ¾ط±ط±غŒط³ع© ط¨ط§ط´ط¯.':change<-4?'ظپط´ط§ط± ظپط±ظˆط´ ط¯غŒط¯ظ‡ ظ…غŒâ€Œط´ظˆط¯ط› ط¨ط±ط§غŒ ط¨ط±ط±ط³غŒ ط¨ط±ع¯ط´طھطŒ ظ…ظ†طھط¸ط± طھط£غŒغŒط¯ ط±ظˆظ†ط¯ ظˆ ط­ظ…ط§غŒطھ ط¨ظ…ط§ظ†.':'طھط؛غŒغŒط± ط±ظˆط²ط§ظ†ظ‡ ظ…ط­ط¯ظˆط¯ ط§ط³طھط› ط±ظˆظ†ط¯ ظˆ ط­ط¬ظ… ظ…ط¹ط§ظ…ظ„ط§طھ ط±ط§ ط¯ط± طھط§غŒظ…â€Œظپط±غŒظ…â€Œظ‡ط§غŒ ظ…ط®طھظ„ظپ ط¨ط±ط±ط³غŒ ع©ظ†.';
+ $('signal').innerHTML=`<strong>ط¨ط±ط±ط³غŒ ط§ظˆظ„غŒظ‡: ${label}</strong><br>ظ‚غŒظ…طھ: $${money(c.current_price)}<br>طھط؛غŒغŒط± غ²غ´ ط³ط§ط¹طھظ‡: <span class="${change>=0?'up':'down'}">${change.toFixed(2)}%</span><br>ط­ط¬ظ… غ²غ´ ط³ط§ط¹طھظ‡: $${money(volume)}<br>ط§ط±ط²ط´ ط¨ط§ط²ط§ط±: $${money(cap)}<br>${advice}<br><span class="muted">ط§غŒظ† ط§ط·ظ„ط§ط¹ط§طھ ط¨ظ‡â€Œطھظ†ظ‡ط§غŒغŒ ظ†ظ‚ط·ظ‡ ظˆط±ظˆط¯ غŒط§ ط®ط±ظˆط¬ ظ…ط¹طھط¨ط± طھط¹غŒغŒظ† ظ†ظ…غŒâ€Œع©ظ†ط¯.</span>`;
  const symbol='BINANCE:'+c.symbol.toUpperCase()+'USDT';
  $('chart').innerHTML='<div id="tv_chart" style="height:100%;width:100%"></div>';
- if(window.TradingView){try{new TradingView.widget({autosize:true,symbol,interval:'60',timezone:'Etc/UTC',theme:'dark',style:'1',locale:'en',enable_publishing:false,allow_symbol_change:true,container_id:'tv_chart'});}catch(e){$('chart').innerHTML='<div class="chart-placeholder">نمودار برای این نماد در منبع انتخابی در دسترس نیست.</div>';}}
- else $('chart').innerHTML='<div class="chart-placeholder">سرویس نمودار بارگذاری نشد؛ اتصال اینترنت را بررسی کن.</div>';
+ if(window.TradingView){try{new TradingView.widget({autosize:true,symbol,interval:'60',timezone:'Etc/UTC',theme:'dark',style:'1',locale:'en',enable_publishing:false,allow_symbol_change:true,container_id:'tv_chart'});}catch(e){$('chart').innerHTML='<div class="chart-placeholder">ظ†ظ…ظˆط¯ط§ط± ط¨ط±ط§غŒ ط§غŒظ† ظ†ظ…ط§ط¯ ط¯ط± ظ…ظ†ط¨ط¹ ط§ظ†طھط®ط§ط¨غŒ ط¯ط± ط¯ط³طھط±ط³ ظ†غŒط³طھ.</div>';}}
+ else $('chart').innerHTML='<div class="chart-placeholder">ط³ط±ظˆغŒط³ ظ†ظ…ظˆط¯ط§ط± ط¨ط§ط±ع¯ط°ط§ط±غŒ ظ†ط´ط¯ط› ط§طھطµط§ظ„ ط§غŒظ†طھط±ظ†طھ ط±ط§ ط¨ط±ط±ط³غŒ ع©ظ†.</div>';
  render();
 }
 $('coinList').addEventListener('click',e=>{
@@ -134,15 +134,14 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
 function addMessage(txt,who){const d=document.createElement('div');d.className='bubble '+who;d.textContent=txt;$('messages').appendChild(d);$('messages').scrollTop=$('messages').scrollHeight;}
 async function sendChat(){
  const input=$('chatInput'),q=input.value.trim();if(!q)return;input.value='';addMessage(q,'user');
- if(!AI_ENDPOINT){addMessage('بخش چت هنوز به سرویس هوش مصنوعی متصل نشده است. برای فعال‌سازی، باید یک سرور واسط امن بسازی و نشانی آن را در متغیر AI_ENDPOINT قرار بدهی. کلید API را در این فایل HTML قرار نده؛ چون برای همه بازدیدکنندگان قابل مشاهده می‌شود.','bot');return;}
+ if(!AI_ENDPOINT){addMessage('ط¨ط®ط´ ع†طھ ظ‡ظ†ظˆط² ط¨ظ‡ ط³ط±ظˆغŒط³ ظ‡ظˆط´ ظ…طµظ†ظˆط¹غŒ ظ…طھطµظ„ ظ†ط´ط¯ظ‡ ط§ط³طھ. ط¨ط±ط§غŒ ظپط¹ط§ظ„â€Œط³ط§ط²غŒطŒ ط¨ط§غŒط¯ غŒع© ط³ط±ظˆط± ظˆط§ط³ط· ط§ظ…ظ† ط¨ط³ط§ط²غŒ ظˆ ظ†ط´ط§ظ†غŒ ط¢ظ† ط±ط§ ط¯ط± ظ…طھط؛غŒط± AI_ENDPOINT ظ‚ط±ط§ط± ط¨ط¯ظ‡غŒ. ع©ظ„غŒط¯ API ط±ط§ ط¯ط± ط§غŒظ† ظپط§غŒظ„ HTML ظ‚ط±ط§ط± ظ†ط¯ظ‡ط› ع†ظˆظ† ط¨ط±ط§غŒ ظ‡ظ…ظ‡ ط¨ط§ط²ط¯غŒط¯ع©ظ†ظ†ط¯ع¯ط§ظ† ظ‚ط§ط¨ظ„ ظ…ط´ط§ظ‡ط¯ظ‡ ظ…غŒâ€Œط´ظˆط¯.','bot');return;}
  try{
   const r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,language:'fa',selectedCoin:selected?{id:selected.id,name:faName(selected),symbol:selected.symbol,price:selected.current_price}:null})});
-  if(!r.ok)throw Error('پاسخ سرور ناموفق بود');const data=await r.json();addMessage(data.reply||data.answer||'پاسخ خالی از سرور دریافت شد.','bot');
- }catch(e){addMessage('ارتباط با دستیار برقرار نشد. آدرس سرور و تنظیمات آن را بررسی کن.','bot');}
+  if(!r.ok)throw Error('ظ¾ط§ط³ط® ط³ط±ظˆط± ظ†ط§ظ…ظˆظپظ‚ ط¨ظˆط¯');const data=await r.json();addMessage(data.reply||data.answer||'ظ¾ط§ط³ط® ط®ط§ظ„غŒ ط§ط² ط³ط±ظˆط± ط¯ط±غŒط§ظپطھ ط´ط¯.','bot');
+ }catch(e){addMessage('ط§ط±طھط¨ط§ط· ط¨ط§ ط¯ط³طھغŒط§ط± ط¨ط±ظ‚ط±ط§ط± ظ†ط´ط¯. ط¢ط¯ط±ط³ ط³ط±ظˆط± ظˆ طھظ†ط¸غŒظ…ط§طھ ط¢ظ† ط±ط§ ط¨ط±ط±ط³غŒ ع©ظ†.','bot');}
 }
 $('sendChat').onclick=sendChat;$('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat()});
 loadCoins();setInterval(loadCoins,120000);
 </script>
 </body>
 </html>
-پاسخ تکمیل شد
